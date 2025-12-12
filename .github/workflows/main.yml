@@ -1,0 +1,36 @@
+# Advanced Spam Detector Discussion App
+
+**A browser-based spam detector with discussion/chat interface, combining Machine Learning, keyword detection, and number detection.**
+
+---
+
+## Features
+
+- Real-time spam detection in the browser
+- ML-based prediction using TensorFlow.js
+- Keyword detection for common spam words
+- Number detection (phone numbers, amounts, codes)
+- Discussion/chat interface to see multiple messages
+- Modern and responsive design with CSS
+
+---
+
+## Demo
+
+Type messages into the textarea and click **Send**. Messages will appear in the discussion area and be classified as:
+
+- **Red (Left)** → Spam  
+- **Green (Right)** → Safe/Ham  
+
+---
+
+## Installation
+
+1. Clone or download the repository.
+2. Open `index.html` in any modern browser (no server required).
+3. Ensure internet connection to load TensorFlow.js CDN.
+
+---
+
+## File Structure
+
